@@ -1,0 +1,18 @@
+# --- Rust Specific ---
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# --- Environment/Secrets ---
+.env
+# If you eventually use a GitHub Token for the API:
+github_token.txt
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- IDE Specific ---
+.vscode/
+.idea/
+*.swp
